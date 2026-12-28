@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Details - CarePlus Clinic</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">CarePlus Clinic</a>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="doctors.html">Doctors</a></li>
+            <li><a href="appointment.html">Appointment</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="details-section">
+
+    <h1>Doctor Details</h1>
+
+    <div id="doctor-details" class="details-card">
+        Loading doctor details...
+    </div>
+
+    <h2>Choose Appointment Date</h2>
+
+    <input type="date" id="appointment-date" class="date-input">
+
+    <h2>Available Time Slots</h2>
+
+    <div id="slot-list" class="slot-container">
+        <p>Select a date to view available slots.</p>
+    </div>
+
+    <p id="slot-message" class="slot-message"></p>
+
+</main>
+
+<footer>
+    <p>© 2026 CarePlus Clinic</p>
+</footer>
+
+<script src="./data.js"></script>
+<script src="./slots.js"></script>
+<script src="./doctor-details.js"></script>
+
+</body>
+</html>

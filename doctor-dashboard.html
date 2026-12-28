@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">CarePlus Clinic</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li>
+    <a href="doctor-dashboard.html">Doctor Dashboard</a>
+</li>
+        </ul>
+    </nav>
+</header>
+
+<section class="section">
+    <h1>Doctor Dashboard</h1>
+
+    <label>Select Date</label>
+    <input type="date" id="doctor-date">
+
+    <div class="card-container">
+        <div class="card">
+            <h3>Total Patients</h3>
+            <p id="total-patients" class="stat">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Completed</h3>
+            <p id="completed-patients" class="stat">0</p>
+        </div>
+
+        <div class="card">
+            <h3>No-show</h3>
+            <p id="no-show-patients" class="stat">0</p>
+        </div>
+    </div>
+
+    <h2>Daily Schedule</h2>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Token</th>
+                    <th>Patient</th>
+                    <th>Doctor</th>
+                    <th>Time</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="doctor-table"></tbody>
+        </table>
+    </div>
+
+    <p id="consultation-stats" class="notice"></p>
+</section>
+
+<footer>
+    <p>© 2026 CarePlus Clinic</p>
+</footer>
+
+<script src="./data.js"></script>
+<script src="./doctor.js"></script>
+</body>
+</html>
