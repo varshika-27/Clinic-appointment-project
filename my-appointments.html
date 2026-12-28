@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Appointments - CarePlus Clinic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">CarePlus Clinic</a>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="doctors.html">Doctors</a></li>
+            <li><a href="appointment.html">Book Appointment</a></li>
+            <li><a href="my-appointments.html" class="active">My Appointments</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="section">
+
+    <h1>My Appointments</h1>
+
+    <form id="search-form" class="booking-form">
+
+        <label for="search-phone">Enter Registered Phone Number</label>
+
+        <input
+            type="tel"
+            id="search-phone"
+            maxlength="10"
+            pattern="[0-9]{10}"
+            placeholder="Enter 10-digit phone number"
+            required
+        >
+
+        <button type="submit">Search Appointments</button>
+
+    </form>
+
+    <div id="appointment-list" class="appointment-list">
+
+        <p class="no-appointments">
+            Enter your registered phone number to view your appointments.
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 CarePlus Clinic. All Rights Reserved.</p>
+</footer>
+
+<script src="./data.js"></script>
+<script src="./appointments.js"></script>
+
+</body>
+</html>
